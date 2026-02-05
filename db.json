@@ -1,0 +1,107 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "email": "admin@mail.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "Stephian",
+      "email": "stephian@mail.com",
+      "password": "kiwkiw123",
+      "role": "customer"
+    }
+  ],
+  "customers": [
+    {
+      "id": "1",
+      "userId": 2,
+      "phone": "08123456789",
+      "address": "Jakarta"
+    },
+    {
+      "id": "2",
+      "userId": 3,
+      "phone": "08998765432",
+      "address": "Surabaya"
+    },
+    {
+      "id": "919a",
+      "phone": "089637265282",
+      "address": "Sidoarjo"
+    }
+  ],
+  "packages": [
+    {
+      "id": "1",
+      "image": "/images/three.png",
+      "name": "Three 50.000",
+      "price": 50000,
+      "description": "Voucher Paket Three menyediakan akses internet cepat dan stabil dengan berbagai pilihan kuota yang dapat disesuaikan dengan kebutuhan harian hingga bulanan kamu."
+    },
+    {
+      "id": "2",
+      "image": "/images/telkomsel.png",
+      "name": "Telkomsel 50.000",
+      "price": 50000,
+      "description": "Voucher Paket Telkomsel menyediakan akses internet cepat dan stabil dengan berbagai pilihan kuota yang dapat disesuaikan dengan kebutuhan harian hingga bulanan kamu."
+    },
+    {
+      "id": "2",
+      "image": "/images/xl-axiata.png",
+      "name": "XL Axiata 50.000",
+      "price": 50000,
+      "description": "Voucher Paket XL Axiata menyediakan akses internet cepat dan stabil dengan berbagai pilihan kuota yang dapat disesuaikan dengan kebutuhan harian hingga bulanan kamu."
+    }
+  ],
+  "transactions": [
+    {
+      "id": "ab79",
+      "customerId": 1,
+      "packageId": "1",
+      "qty": 1,
+      "total": 50000,
+      "status": "PAID",
+      "createdAt": "2026-02-01"
+    },
+    {
+      "id": "a87e",
+      "customerId": 1,
+      "packageId": "2",
+      "qty": 1,
+      "total": 50000,
+      "status": "PAID",
+      "createdAt": "2026-02-05T06:22:23.984Z"
+    },
+    {
+      "id": "a2e4",
+      "customerId": 1,
+      "packageId": "2",
+      "qty": 1,
+      "total": 50000,
+      "status": "PENDING",
+      "createdAt": "2026-02-05T08:09:44.602Z"
+    },
+    {
+      "id": "0c34",
+      "customerId": 1,
+      "packageId": "2",
+      "qty": 1,
+      "total": 50000,
+      "status": "PENDING",
+      "createdAt": "2026-02-05T08:10:39.901Z"
+    },
+    {
+      "id": "2180",
+      "customerId": 1,
+      "packageId": "2",
+      "qty": 1,
+      "total": 50000,
+      "status": "PENDING",
+      "createdAt": "2026-02-05T08:31:28.658Z"
+    }
+  ]
+}
