@@ -19,13 +19,13 @@ export const Hero = () => {
           <div className="flex items-center gap-4">
             <a
               href="#"
-              className="px-6 py-2 bg-indigo-500 text-white rounded-md w-fit"
+              className="px-6 py-2 bg-indigo-500 text-white rounded-md w-fit text-center"
             >
               Beli Sekarang
             </a>
             <a
               href="#"
-              className="px-6 py-2 bg-white rounded-md w-fit hover:bg-gray-100"
+              className="px-6 py-2 bg-white rounded-md w-fit hover:bg-gray-100 text-center"
             >
               Lihat Layanan
             </a>

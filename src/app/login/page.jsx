@@ -18,7 +18,7 @@ export default function LoginPage() {
   }
   return (
     <div className="h-screen max-w-md mx-auto flex items-center justify-center">
-      <div className="w-full">
+      <div className="w-full px-4">
         <h1 className="text-2xl font-semibold text-center mb-4">
           Masuk ke <span className="italic">Your</span>Voucher
         </h1>

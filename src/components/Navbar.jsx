@@ -22,7 +22,7 @@ export const Navbar = () => {
           </Link>
           <Link
             href="#"
-            className="px-6 py-2 bg-indigo-600 text-white rounded-md"
+            className="hidden sm:block px-6 py-2 bg-indigo-600 text-white rounded-md"
           >
             Register
           </Link>

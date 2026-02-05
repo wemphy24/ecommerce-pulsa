@@ -30,7 +30,7 @@ export default function AdminLayout({ children }) {
 
       <div className="container mx-auto px-4 py-6 flex gap-6">
         {/* Sidebar */}
-        <aside className="w-64 flex-shrink-0">
+        <aside className="w-64 shrink-0">
           <nav className="bg-white rounded-lg shadow-md p-4">
             <ul className="space-y-2">
               {navItems.map((item) => {
